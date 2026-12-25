@@ -1,0 +1,19 @@
+{
+  "name": "arena-7-serveur-1v1",
+  "version": "1.0.0",
+  "description": "ARENA 7 - prototype serveur 1v1 en ligne, salons par code",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
